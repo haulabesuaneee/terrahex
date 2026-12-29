@@ -680,7 +680,7 @@
   <div class="story-copy chapter-copy chapter-two"><div class="chapter-n">03 / Khói lửa</div><h2>Ở những nơi<br>khó tiếp cận.</h2><p>Ripple · Đi chéo qua các thanh gỗ cháy và tro bụi.</p></div>
   <div class="story-copy chapter-copy chapter-world" data-story-copy="3" style="--scene-accent:#b6d995"><div class="chapter-n">04 / Rừng sâu</div><h2>Lạc giữa<br>rừng rậm.</h2><p>Wave · Nâng từng chân vượt thân cây đổ; quan sát động vật hoang dã.</p></div><div class="story-copy chapter-copy chapter-world" data-story-copy="4" style="--scene-accent:#d4e4ff"><div class="chapter-n">05 / Mặt Trăng</div><h2>Dấu chân<br>ngoài Trái Đất.</h2><p>Ripple · Men rìa hố va chạm, bụi bật lên khi chân chạm đất.</p></div><div class="story-copy chapter-copy chapter-world" data-story-copy="5" style="--scene-accent:#ffe1a0"><div class="chapter-n">06 / Sao Kim</div><h2>Sao Kim<br>rực vàng.</h2><p>Tripod · Leo gờ bazan, băng qua dốc đá và bụi vàng.</p></div><div class="story-copy chapter-copy chapter-world" data-story-copy="6" style="--scene-accent:#a8dbea"><div class="chapter-n">07 / Vệ tinh Sao Thổ</div><h2>Dưới vành<br>đai Sao Thổ.</h2><p>Wave · Bước chéo qua khe băng trên Enceladus, vệ tinh Sao Thổ.</p></div>
 <aside class="terra-console" aria-label="Giao diện điều khiển mô phỏng">
- <div class="terra-console-head terra-weather-head"><div class="terra-weather" id="terra-weather" aria-label="Thời tiết trực tuyến TP. Hồ Chí Minh" data-state="loading" title="Thời tiết TP.HCM theo Open-Meteo, không phải cảm biến trên robot. Cập nhật mỗi 15 phút."><div class="terra-wx-icon" id="terra-wx-icon" aria-hidden="true">☀</div><div class="terra-wx-reading"><strong id="terra-wx-temp">--°C</strong><span id="terra-wx-condition">Đang cập nhật</span><button type="button" id="terra-mic" title="Nhận dạng giọng nói" aria-label="Nhận dạng giọng nói tiếng Việt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-3 0h6"/></svg></button></div><div class="terra-wx-meta"><span>TP.HCM</span><small id="terra-wx-time">···</small><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></div><button type="button" id="terra-wx-refresh" aria-label="Cập nhật thời tiết" title="Cập nhật thời tiết"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg></button></div><button class="terra-status" type="button" id="terra-mode" title="Kết nối Wi-Fi TERRAHEX" aria-live="polite">ESP32 · Đang tìm</button></div>
+ <div class="terra-console-head terra-weather-head"><div class="terra-weather" id="terra-weather" aria-label="Thời tiết trực tuyến TP. Hồ Chí Minh" data-state="loading" title="Thời tiết TP.HCM theo Open-Meteo, không phải cảm biến trên robot. Cập nhật mỗi 15 phút."><div class="terra-wx-icon" id="terra-wx-icon" aria-hidden="true">☀</div><div class="terra-wx-reading"><strong id="terra-wx-temp">--°C</strong><span id="terra-wx-condition">Đang cập nhật</span><button type="button" id="terra-mic" title="Nhận dạng giọng nói" aria-label="Nhận dạng giọng nói tiếng Việt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-3 0h6"/></svg></button></div><div class="terra-wx-meta"><button type="button" id="terra-wx-location" aria-label="Chọn vị trí thời tiết" title="Chạm để lấy thời tiết gần vị trí bạn; cần cho phép vị trí">TP.HCM</button><small id="terra-wx-time" title="Giờ hiện tại theo thiết bị">···</small><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></div><button type="button" id="terra-wx-refresh" aria-label="Cập nhật thời tiết" title="Cập nhật thời tiết"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg></button></div><button class="terra-status" type="button" id="terra-mode" title="Kết nối Wi-Fi TERRAHEX" aria-live="polite">ESP32 · Đang tìm</button></div>
  <section class="terra-section terra-gaits" aria-label="Chọn dáng đi"><div class="terra-gait-grid"><button type="button" data-gait="tripod" aria-pressed="true"><strong>Tripod</strong><small>3 + 3</small></button><button type="button" data-gait="ripple" aria-pressed="false"><strong>Ripple</strong><small>2 + 4</small></button><button type="button" data-gait="wave" aria-pressed="false"><strong>Wave</strong><small>1 + 5</small></button></div><div class="terra-gait-note" id="gait-note">3 chân vung · 3 chân chống</div><div hidden aria-hidden="true"><span id="fw-phase"></span><i id="fw-progress"></i><span id="fw-angles"></span></div></section><section class="terra-section terra-manual" aria-label="Điều khiển tay"><div class="terra-motion-settings">
  <label class="terra-range-setting" for="terra-speed"><span>Vận tốc</span><output id="terra-speed-value" for="terra-speed">1.0×</output><input id="terra-speed" type="range" min="0.5" max="2" step="0.25" value="1" aria-label="Vận tốc mô hình"></label>
  <label class="terra-range-setting" for="terra-manual-steps"><span>Số bước</span><output id="terra-step-value" for="terra-manual-steps">1</output><input id="terra-manual-steps" type="range" min="1" max="5" step="1" value="1" aria-label="Số bước mỗi lệnh"></label>
@@ -750,7 +750,7 @@
         <button type="button" id="btn-walk-preview" aria-pressed="false">▷ Minh họa bước đi</button>
       </div>
     </section></div>
-  <div class="story-bottom"><div class="story-index"><span id="story-index">01 / 07</span><div class="index-line"><i id="story-bar"></i></div><span id="story-chapter">Khám phá</span></div><button class="story-scroll" aria-label="Cuộn xuống để khám phá">Cuộn để khám phá<svg viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="story-note">Ngoại cảnh minh họa<br>Không phải thử nghiệm thực tế</span></div>
+  <div class="story-bottom"><div class="story-index"><span id="story-index">01 / 07</span><div class="index-line"><i id="story-bar"></i></div><span id="story-chapter">Khám phá</span></div><button class="story-scroll" aria-label="Cuộn xuống để khám phá">Cuộn để khám phá<svg viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="story-note" id="story-live-weather" title="Thời tiết tại vị trí người xem"><span id="story-live-temp">TP.HCM · --°C</span><br><span id="story-live-clock">--:--</span></span></div>
  </div>
 </section>
 <section id="assembly" class="assembly" data-exploded="false" aria-label="Khám phá từng linh kiện trong mô hình 3D">
@@ -1572,7 +1572,8 @@
         camera.aspect = w / h;
         if(container.closest(".viewer-slot")&&!phoneGraphics){const target=scenicRun?(scenicRun.ch===1?(innerWidth<=760?19.5:14.2):(innerWidth<=600?12.4:9.5)):HERO_VIEW.radius();if(Math.abs(orbit.targetRadius-target)>.05)orbit.radius=orbit.targetRadius=target;}
         camera.updateProjectionMatrix();
-        if(!phoneGraphics||Math.abs(renderer.domElement.width-w*renderDpr)>=1||Math.abs(renderer.domElement.height-h*renderDpr)>=1)renderer.setSize(w, h, false);sceneDirty=true;
+        if(!phoneGraphics||Math.abs(renderer.domElement.width-w*renderDpr)>=1||Math.abs(renderer.domElement.height-h*renderDpr)>=1){renderer.setSize(w,h,false);sceneDirty=true;if(phoneGraphics&&scene)renderer.render(scene,camera);}
+        else if(!phoneGraphics)sceneDirty=true;
       }
 
       /**
@@ -2417,13 +2418,10 @@
 
         const poseActive=!!fwMode||!!introGreeting||!!(scenicRun&&!scenicRun.done)||previewWalk||terraSettle>0||state.gesture!=='none'||Math.hypot(state.moveForward,state.moveTurn,terraStrafe)>.02;
         const camActive=state.autoRotate||orbit.isDragging||Math.abs(orbit.targetTheta-orbit.theta)+Math.abs(orbit.targetPhi-orbit.phi)+Math.abs(orbit.targetRadius-orbit.radius)>.0001;
-        if(sceneDirty||poseActive||camActive||now%2000<frameMs){
+        if(sceneDirty||poseActive||camActive||(!phoneGraphics&&now%2000<frameMs)){
           updateContactShadows();if(renderer.shadowMap.enabled&&(!phoneGraphics||now-shadowAt>=85||!poseActive)){renderer.shadowMap.needsUpdate=true;shadowAt=now;}
           renderer.render(scene,camera);renderCallouts();sceneDirty=false;
-          if(phoneGraphics&&frameMs<100&&poseActive){
-            frameAverage=.93*frameAverage+.07*Math.min(80,actualDt*1000);
-            if(now-qualityAt>2500){qualityAt=now;const max=Math.min(devicePixelRatio||1,2),next=frameAverage>33?Math.max(Math.min(max,1.5),renderDpr-.2):frameAverage<22?Math.min(max,renderDpr+.1):renderDpr;if(Math.abs(next-renderDpr)>.05){renderDpr=next;renderer.setPixelRatio(next);sceneDirty=true;}}
-          }
+          // The mobile canvas stays at its initial DPR to avoid transient black/blank frames.
         }
 
         if (state.activeTab === 'map') {
@@ -3528,25 +3526,37 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ins
 <script id="terra-weather-widget">
 (()=>{
  const card=document.getElementById('terra-weather');if(!card)return;
- const temp=document.getElementById('terra-wx-temp'),condition=document.getElementById('terra-wx-condition'),time=document.getElementById('terra-wx-time'),icon=document.getElementById('terra-wx-icon'),refresh=document.getElementById('terra-wx-refresh');
- const api='https://api.open-meteo.com/v1/forecast?latitude=10.7769&longitude=106.7009&current=temperature_2m,weather_code,is_day,relative_humidity_2m&timezone=Asia%2FHo_Chi_Minh&temperature_unit=celsius&forecast_days=1';
- const key='terra_weather_hcm_v1';let cached=null,busy=false;
+ const temp=document.getElementById('terra-wx-temp'),condition=document.getElementById('terra-wx-condition'),time=document.getElementById('terra-wx-time'),icon=document.getElementById('terra-wx-icon'),refresh=document.getElementById('terra-wx-refresh'),city=document.getElementById('terra-wx-location'),sceneTemp=document.getElementById('story-live-temp'),sceneClock=document.getElementById('story-live-clock');
+ let location={lat:10.7769,lon:106.7009,label:'TP.HCM'},cached=null,busy=false;
+ const key='terra_weather_hcm_live_v2',clockFmt=new Intl.DateTimeFormat('vi-VN',{hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+ function tick(){const now=clockFmt.format(new Date());if(time.textContent!==now)time.textContent=now;if(sceneClock.textContent!==now)sceneClock.textContent=now}
+ tick();setInterval(tick,1000);
  function describe(code,day){if(code===0)return [day?'Nắng':'Trời quang',day?'☀':'☾'];if(code<=3)return ['Có mây','☁'];if(code===45||code===48)return ['Sương mù','≋'];if(code>=51&&code<=57)return ['Mưa phùn','☂'];if(code>=95)return ['Dông','ϟ'];if(code>=71&&code<=77||code===85||code===86)return ['Tuyết','❄'];if(code>=61&&code<=82)return ['Mưa','☂'];return ['Ngoài trời','☁']}
  function valid(v){return v&&Number.isFinite(v.t)&&v.t>-60&&v.t<70&&typeof v.c==='string'&&typeof v.stamp==='string'&&typeof v.i==='string'&&Number.isFinite(v.at)}
- function draw(v,stale=false){if(!valid(v))return;temp.textContent=Number(v.t).toLocaleString('vi-VN',{maximumFractionDigits:1})+'°C';condition.textContent=v.c;icon.textContent=v.i;time.textContent=(stale?'Cũ · ':'')+v.stamp;card.dataset.state=stale?'offline':'live';card.title='TP.HCM · Open-Meteo · '+v.stamp+(stale?' (dữ liệu lưu gần nhất, chưa cập nhật)':' · dữ liệu thời tiết trực tuyến, không phải cảm biến robot')}
+ function draw(v,stale=false){if(!valid(v))return;const formatted=Number(v.t).toLocaleString('vi-VN',{maximumFractionDigits:1})+'°C';temp.textContent=formatted;condition.textContent=v.c+(stale?' · Cũ':'');icon.textContent=v.i;city.textContent=location.label;sceneTemp.textContent=location.label+' · '+(stale?'~':'')+formatted;card.dataset.state=stale?'offline':'live';card.title=location.label+' · Open-Meteo · dữ liệu khí tượng '+v.stamp+(stale?' (dữ liệu đã lưu, chưa cập nhật)':' · nhiệt độ không phải số đo cảm biến robot');document.getElementById('story-live-weather').title=card.title;}
+ function blank(){temp.textContent='--°C';condition.textContent='Chưa có dữ liệu';icon.textContent='☁';city.textContent=location.label;sceneTemp.textContent=location.label+' · --°C';card.dataset.state='offline';}
  try{const c=JSON.parse(localStorage.getItem(key)||'null');if(valid(c)){cached=c;draw(c,Date.now()-c.at>20*60000)}}catch(_){}
  async function readWeather(){
   if(busy)return;busy=true;refresh.disabled=true;
+  const selected={...location};
   try{
-   let v=null;
-   try{const r=await fetch(api,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(6500)});if(!r.ok)throw Error('weather');const d=await r.json(),c=d.current;if(!c||!Number.isFinite(c.temperature_2m)||!Number.isFinite(c.weather_code)||!/^\d{4}-\d\d-\d\dT\d\d:\d\d/.test(c.time))throw Error('data');const [label,symbol]=describe(c.weather_code,c.is_day);v={t:c.temperature_2m,c:label,i:symbol,stamp:c.time.slice(11,16),at:Date.now()};}catch(_){
-    // Reuse the already running local weather lookup if the browser cannot reach Open-Meteo.
-    const r=await fetch('/disabled/assist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:'Thời tiết TP. Hồ Chí Minh hiện tại',history:[]}),signal:AbortSignal.timeout(9500)});const d=await r.json();const m=String(d.reply||'').match(/lúc (\d\d:\d\d),\s*\d\d\/\d\d\/\d{4}: khoảng\s*(-?\d+(?:[,.]\d+)?)°C,\s*([^;]+);/i);if(!r.ok||d.source!=='weather'||!m)throw Error('unavailable');const label=m[3].trim(),symbol=/mưa/i.test(label)?'☂':/dông/i.test(label)?'ϟ':/mây/i.test(label)?'☁':/sương/i.test(label)?'≋':'☀';v={t:Number(m[2].replace(',','.')),c:label,i:symbol,stamp:m[1],at:Date.now()};
-   }
-   if(!valid(v))throw Error('invalid');cached=v;draw(v);try{localStorage.setItem(key,JSON.stringify(v))}catch(_){}
-  }catch(_){if(cached){draw(cached,true)}else{temp.textContent='--°C';condition.textContent='Ngoại tuyến';icon.textContent='☁';time.textContent='Chưa có dữ liệu';card.dataset.state='offline'}}finally{busy=false;refresh.disabled=false}
+   const params=new URLSearchParams({latitude:String(selected.lat),longitude:String(selected.lon),current:'temperature_2m,weather_code,is_day',timezone:'auto',temperature_unit:'celsius',forecast_days:'1'});
+   const r=await fetch('https://api.open-meteo.com/v1/forecast?'+params,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(6500)});
+   if(!r.ok)throw Error('weather');const d=await r.json(),c=d.current;
+   if(!c||!Number.isFinite(c.temperature_2m)||!Number.isFinite(c.weather_code)||!/^\d{4}-\d\d-\d\dT\d\d:\d\d/.test(c.time))throw Error('data');
+   const [label,symbol]=describe(c.weather_code,c.is_day),v={t:c.temperature_2m,c:label,i:symbol,stamp:c.time.replace('T',' '),at:Date.now()};
+   if(selected.lat!==location.lat||selected.lon!==location.lon)return;
+   if(!valid(v))throw Error('invalid');cached=v;draw(v);
+   // Only the default city cache persists; visitor location stays in memory.
+   if(location.label==='TP.HCM')try{localStorage.setItem(key,JSON.stringify(v))}catch(_){}
+  }catch(_){if(cached){draw(cached,true)}else{blank()}}
+  finally{busy=false;refresh.disabled=false;if(selected.lat!==location.lat||selected.lon!==location.lon)readWeather()}
  }
- refresh.addEventListener('click',readWeather);window.addEventListener('online',readWeather);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&(!cached||Date.now()-cached.at>=15*60000))readWeather()});readWeather();setInterval(()=>{if(!document.hidden)readWeather()},15*60000);
+ city.addEventListener('click',()=>{
+   if(!navigator.geolocation){readWeather();return;}
+   navigator.geolocation.getCurrentPosition(p=>{const lat=Math.round(p.coords.latitude*10)/10,lon=Math.round(p.coords.longitude*10)/10;location={lat,lon,label:'Vị trí bạn'};cached=null;blank();readWeather();},()=>{readWeather();},{enableHighAccuracy:false,timeout:5000,maximumAge:300000});
+ });
+ refresh.addEventListener('click',readWeather);window.addEventListener('online',readWeather);document.addEventListener('visibilitychange',()=>{if(!document.hidden){tick();readWeather()}});readWeather();setInterval(()=>{if(!document.hidden)readWeather()},5*60000);
 })();
 </script>
 
@@ -3691,4 +3701,11 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ins
  .story-pin[data-chapter="0"] .viewer-slot{height:70%!important}
  .terra-console{top:8svh!important;bottom:auto!important;max-height:84svh!important}
 }
+</style><style id="terra-guest-live">
+#terra-wx-location{font:inherit;color:inherit;background:transparent;border:0;padding:0;margin:0;white-space:nowrap;cursor:pointer;touch-action:manipulation}
+#terra-wx-location:hover{color:#ffce9c}
+#terra-wx-time,#story-live-clock{font-variant-numeric:tabular-nums}
+#story-live-weather{font-size:11px;line-height:1.35;max-width:none;white-space:nowrap;color:#f6dfc3}
+.story-pin[data-chapter="0"] #story-live-weather{visibility:hidden}
+@media(max-width:760px){#story-live-weather{font-size:10px}}
 </style></body></html>
