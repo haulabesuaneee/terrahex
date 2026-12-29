@@ -680,7 +680,7 @@
   <div class="story-copy chapter-copy chapter-two"><div class="chapter-n">03 / Khói lửa</div><h2>Ở những nơi<br>khó tiếp cận.</h2><p>Ripple · Đi chéo qua các thanh gỗ cháy và tro bụi.</p></div>
   <div class="story-copy chapter-copy chapter-world" data-story-copy="3" style="--scene-accent:#b6d995"><div class="chapter-n">04 / Rừng sâu</div><h2>Lạc giữa<br>rừng rậm.</h2><p>Wave · Nâng từng chân vượt thân cây đổ; quan sát động vật hoang dã.</p></div><div class="story-copy chapter-copy chapter-world" data-story-copy="4" style="--scene-accent:#d4e4ff"><div class="chapter-n">05 / Mặt Trăng</div><h2>Dấu chân<br>ngoài Trái Đất.</h2><p>Ripple · Men rìa hố va chạm, bụi bật lên khi chân chạm đất.</p></div><div class="story-copy chapter-copy chapter-world" data-story-copy="5" style="--scene-accent:#ffe1a0"><div class="chapter-n">06 / Sao Kim</div><h2>Sao Kim<br>rực vàng.</h2><p>Tripod · Leo gờ bazan, băng qua dốc đá và bụi vàng.</p></div><div class="story-copy chapter-copy chapter-world" data-story-copy="6" style="--scene-accent:#a8dbea"><div class="chapter-n">07 / Vệ tinh Sao Thổ</div><h2>Dưới vành<br>đai Sao Thổ.</h2><p>Wave · Bước chéo qua khe băng trên Enceladus, vệ tinh Sao Thổ.</p></div>
 <aside class="terra-console" aria-label="Giao diện điều khiển mô phỏng">
- <div class="terra-console-head terra-weather-head"><div class="terra-weather" id="terra-weather" aria-label="Thời tiết trực tuyến TP. Hồ Chí Minh" data-state="loading" title="Thời tiết TP.HCM theo Open-Meteo, không phải cảm biến trên robot. Cập nhật mỗi 15 phút."><div class="terra-wx-icon" id="terra-wx-icon" aria-hidden="true">☀</div><div class="terra-wx-reading"><strong id="terra-wx-temp">--°C</strong><span id="terra-wx-condition">Đang cập nhật</span></div><div class="terra-wx-meta"><span>TP.HCM</span><small id="terra-wx-time">···</small><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></div><button type="button" id="terra-wx-refresh" aria-label="Cập nhật thời tiết" title="Cập nhật thời tiết"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg></button></div><button class="terra-status" type="button" id="terra-mode" title="Kết nối Wi-Fi TERRAHEX" aria-live="polite">ESP32 · Đang tìm</button></div>
+ <div id="guest-voice-toast" role="status" aria-live="polite" hidden></div><div class="terra-console-head terra-weather-head"><div class="terra-weather" id="terra-weather" aria-label="Thời tiết trực tuyến TP. Hồ Chí Minh" data-state="loading" title="Thời tiết TP.HCM theo Open-Meteo, không phải cảm biến trên robot. Cập nhật mỗi 15 phút."><div class="terra-wx-icon" id="terra-wx-icon" aria-hidden="true">☀</div><div class="terra-wx-reading"><strong id="terra-wx-temp">--°C</strong><span id="terra-wx-condition">Đang cập nhật</span><button type="button" id="terra-mic" title="Nhận dạng giọng nói" aria-label="Nhận dạng giọng nói tiếng Việt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-3 0h6"/></svg></button></div><div class="terra-wx-meta"><span>TP.HCM</span><small id="terra-wx-time">···</small><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></div><button type="button" id="terra-wx-refresh" aria-label="Cập nhật thời tiết" title="Cập nhật thời tiết"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg></button></div><button class="terra-status" type="button" id="terra-mode" title="Kết nối Wi-Fi TERRAHEX" aria-live="polite">ESP32 · Đang tìm</button></div>
  <section class="terra-section terra-gaits" aria-label="Chọn dáng đi"><div class="terra-gait-grid"><button type="button" data-gait="tripod" aria-pressed="true"><strong>Tripod</strong><small>3 + 3</small></button><button type="button" data-gait="ripple" aria-pressed="false"><strong>Ripple</strong><small>2 + 4</small></button><button type="button" data-gait="wave" aria-pressed="false"><strong>Wave</strong><small>1 + 5</small></button></div><div class="terra-gait-note" id="gait-note">3 chân vung · 3 chân chống</div><div hidden aria-hidden="true"><span id="fw-phase"></span><i id="fw-progress"></i><span id="fw-angles"></span></div></section><section class="terra-section terra-manual" aria-label="Điều khiển tay"><div class="terra-motion-settings">
  <label class="terra-range-setting" for="terra-speed"><span>Vận tốc</span><output id="terra-speed-value" for="terra-speed">1.0×</output><input id="terra-speed" type="range" min="0.5" max="2" step="0.25" value="1" aria-label="Vận tốc mô hình"></label>
  <label class="terra-range-setting" for="terra-manual-steps"><span>Số bước</span><output id="terra-step-value" for="terra-manual-steps">1</output><input id="terra-manual-steps" type="range" min="1" max="5" step="1" value="1" aria-label="Số bước mỗi lệnh"></label>
@@ -692,7 +692,7 @@
 <div class="terra-latest" id="terra-latest" hidden><div class="terra-mini-msg terra-mini-user" id="terra-latest-user" hidden><span>Bạn</span><p></p></div><div class="terra-mini-msg terra-mini-ai" id="terra-latest-ai" hidden><span>TERRAHEX</span><p></p></div></div>
  <div id="terra-chat-log" class="terra-chat-log" role="log" aria-label="Lịch sử hội thoại"></div>
 <div id="terra-confirm-box" class="terra-confirm-box" hidden><div id="terra-plan"></div><div><button id="terra-confirm" type="button">Chạy mô phỏng</button><button id="terra-cancel" type="button">Hủy</button></div></div><div id="terra-chat-reply" class="terra-chat-reply" aria-live="polite" hidden></div>
- <form id="terra-demo-form" class="terra-chat-bar"><input id="terra-demo-input" type="text" placeholder="Nhắn TERRAHEX…" autocomplete="off" aria-label="Nhập lệnh mô phỏng"><button type="button" id="terra-mic" title="Nhận dạng giọng nói" aria-label="Nhận dạng giọng nói tiếng Việt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-3 0h6"/></svg></button><button type="submit" class="terra-send" aria-label="Gửi lệnh mô phỏng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></form>
+ <form id="terra-demo-form" class="terra-chat-bar"><input id="terra-demo-input" type="text" placeholder="Nhắn TERRAHEX…" autocomplete="off" aria-label="Nhập lệnh mô phỏng"><button type="submit" class="terra-send" aria-label="Gửi lệnh mô phỏng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></form>
  </aside>
  <div class="viewer-slot"><section class="model-column relative px-4 pt-1 pb-2">
       <div id="spider-stage" class="relative w-full h-[270px] sm:h-[290px] rounded-[28px] bg-gradient-to-b from-[#F4F5F7] via-[#ECEEEF] to-[#DFE3E8] shadow-pill overflow-hidden transition-all duration-300">
@@ -3104,7 +3104,9 @@ function renderLatest(){
   u.querySelector('p').textContent=user?.text||'';a.querySelector('p').textContent=answer?.text||'';
  }
  function append(role,text){if(history.length>=200||history.reduce((s,m)=>s+m.text.length,0)+text.length>60000){rep.textContent='Hội thoại đã đạt giới hạn. Xóa lịch sử để bắt đầu mới.';return false}history.push({role,text:text.slice(0,1500)});persist();renderLatest();if(open)renderLog();return true}
-function message(t){rep.textContent=t;rep.hidden=!t}
+let guestVoiceUntil=0,guestToastTimer=0;
+function guestVoiceToast(t){if(!t)return;const el=$('#guest-voice-toast');el.textContent=t;el.hidden=false;clearTimeout(guestToastTimer);guestToastTimer=setTimeout(()=>{el.hidden=true},4000);}
+function message(t){rep.textContent=t;rep.hidden=!t;if(t&&Date.now()<guestVoiceUntil)guestVoiceToast(t)}
 function stopSpeech(){voiceSeq++;window.speechSynthesis?.cancel();if(audioPlayer){audioPlayer.pause();audioPlayer=null}$("#terra-audio-replay").hidden=true}
 async function say(t){
  if(!speak||!t)return;stopSpeech();const id=voiceSeq;const v=(window.speechSynthesis?.getVoices()||[]).find(v=>v.lang.toLowerCase().startsWith('vi'));
@@ -3115,7 +3117,7 @@ async function say(t){
  }catch(e){if(id===voiceSeq&&speak)message('Giọng tiếng Việt chưa phát được: '+e.message+'. Có thể dùng nút Nghe lại nếu âm thanh đã tạo.');}
 }
 $('#terra-audio-replay').addEventListener('click',()=>{if(audioPlayer){audioPlayer.currentTime=0;audioPlayer.play().catch(()=>message('Bấm Đọc để thử lại.'))}});
-function answer(t){append('assistant',t);message('');say(t)}
+function answer(t){append('assistant',t);message('');if(Date.now()<guestVoiceUntil)guestVoiceToast(t);say(t)}
 function setOpen(v){open=v;chatPanel.classList.toggle('terra-chat-open',v);toggle.textContent=v?'Thu gọn':'Mở rộng';toggle.setAttribute('aria-expanded',String(v));if(v)renderLog()}
 toggle.addEventListener('click',()=>setOpen(!open));
 speaker.addEventListener('click',()=>{speak=!speak;speaker.setAttribute('aria-pressed',String(speak));speaker.textContent=speak?'Đọc: bật':'Đọc: tắt';if(!speak)stopSpeech();if(speak){message('Giọng Việt: ưu tiên giọng có sẵn, nếu thiếu dùng Gemini TTS.');const last=history.filter(m=>m.role==='assistant').at(-1);if(last)say(last.text)}});
@@ -3275,15 +3277,16 @@ async function sendText(t){
 $('#terra-demo-form').addEventListener('submit',e=>{e.preventDefault();const t=input.value.trim();input.value='';sendText(t);});
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;mic.title='Nhận tiếng Việt qua trình duyệt; âm thanh có thể gửi tới dịch vụ nhận dạng của trình duyệt.';
 mic.addEventListener('click',()=>{
+ guestVoiceUntil=Date.now()+16000;
  if(hardware){message('Chuyển về mô phỏng để dùng giọng nói.');return;}
- if(!SR){message('Trình duyệt chưa hỗ trợ giọng nói. Thử Chrome/Edge hoặc nhập lệnh.');return;}
+ if(!SR){message('Trình duyệt chưa hỗ trợ nhận dạng giọng nói.');return;}
  if(listening&&recognizer){recognizer.stop();return;}
  try{recognizer=new SR();recognizer.lang='vi-VN';recognizer.continuous=false;recognizer.interimResults=false;recognizer.maxAlternatives=1;
  recognizer.onstart=()=>{stopSpeech();listening=true;mic.classList.add('listening');mic.setAttribute('aria-pressed','true');message('Đang nghe tiếng Việt…');};
- recognizer.onresult=e=>{const t=e.results[0][0].transcript;if(autoVoice.checked&&!hardware){input.value='';sendText(t)}else{input.value=t;message('Đã nghe: '+t+'. Nhấn gửi để xác nhận.');}};
- recognizer.onerror=e=>{message(e.error==='not-allowed'?'Chưa cấp quyền micro. Cho phép micro trên Chrome hoặc nhập lệnh.':e.error==='no-speech'?'Chưa nghe rõ, thử nói lại.':'Không nhận dạng được. Kiểm tra micro và mạng.');};
+ recognizer.onresult=e=>{const t=e.results[0][0].transcript;if(!hardware){input.value='';guestVoiceUntil=Date.now()+16000;guestVoiceToast('Đã nghe: '+t);sendText(t)}};
+ recognizer.onerror=e=>{message(e.error==='not-allowed'?'Chưa cấp quyền micro. Hãy cho phép micro trong trình duyệt.':e.error==='no-speech'?'Chưa nghe rõ, thử nói lại.':'Không nhận dạng được. Kiểm tra micro và mạng.');};
  recognizer.onend=()=>{listening=false;mic.classList.remove('listening');mic.setAttribute('aria-pressed','false');};recognizer.start();
- }catch(_){message('Không mở được micro. Thử Chrome trên localhost.');}
+ }catch(_){message('Không mở được micro. Kiểm tra quyền truy cập micro.');}
 });
 
 const world=document.querySelector('.world');for(const [key,sel] of [['rubble','.scene1 img'],['fire','.scene2 img']]){const source=world.querySelector(sel),layer=document.createElement('div');layer.className='hero-alt-scene hero-alt-'+key;layer.setAttribute('aria-hidden','true');layer.append(source.cloneNode(true));world.insertBefore(layer,world.querySelector('.world-shade'));}
@@ -3656,5 +3659,35 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',ins
  .story-pin:not([data-chapter="0"]) .viewer-slot{top:33%!important;height:55%!important;max-width:100vw!important;left:50%!important}
  .story-pin[data-chapter="1"] .viewer-slot{top:31%!important;height:59%!important}
  .viewer-slot #spider-canvas{width:100%!important;height:100%!important;image-rendering:auto;display:block}
+}
+</style><style id="terra-guest-compact">
+.terra-assistant,#terra-mode{display:none!important;visibility:hidden!important;pointer-events:none!important}
+.terra-weather-head{gap:0!important}
+.terra-wx-reading{display:flex;min-width:0;align-items:center;gap:5px!important}
+#terra-mic{flex:0 0 34px;display:inline-flex!important;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;margin:0 0 0 3px;border:1px solid #ffce9c66;background:#e6a36e15;color:#ffe2c4;touch-action:manipulation}
+#terra-mic svg{width:18px;height:18px;display:block}
+#terra-mic.listening{background:#e66e45;color:white;box-shadow:0 0 14px #ff824aaa;animation:guestMicPulse 1.2s ease-in-out infinite}
+@keyframes guestMicPulse{50%{box-shadow:0 0 22px #ff824a70}}
+#guest-voice-toast{position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);max-width:95%;width:max-content;border-radius:14px;border:1px solid #ffe0ba6b;background:#24170eed;color:#fff0de;padding:7px 11px;font-size:12px;line-height:1.35;z-index:20;text-align:center;pointer-events:none;box-shadow:0 5px 15px #0007}
+#guest-voice-toast[hidden]{display:none!important}
+@media(max-width:760px) and (orientation:portrait){
+ .story-pin[data-chapter="0"] .world-shot.scene0{height:62%!important}
+ .story-pin[data-chapter="0"] .world{background:linear-gradient(180deg,#35160e 46%,#25140df5 65%,#1d110b 100%)}
+ .story-pin[data-chapter="0"] .viewer-slot{top:18%!important;height:39%!important}
+ .story-pin[data-chapter="0"] .terra-console{top:auto!important;bottom:max(3svh,env(safe-area-inset-bottom))!important;height:auto!important;max-height:43svh!important;overflow-y:auto!important;gap:5px!important}
+ .story-pin[data-chapter="0"] .story-bottom{top:auto!important;bottom:45svh!important;right:4vw!important}
+ .terra-wx-reading{gap:4px!important}.terra-wx-reading strong{font-size:18px!important}
+ .terra-wx-reading #terra-wx-condition{font-size:10px;white-space:nowrap}
+ #terra-mic{width:31px;height:31px;flex-basis:31px;margin-left:1px}
+ #terra-mic svg{width:17px;height:17px}
+}
+@media(max-width:360px) and (orientation:portrait){
+ .terra-wx-meta{gap:3px!important}.terra-wx-reading #terra-wx-condition{max-width:43px;overflow:hidden;text-overflow:ellipsis}
+ .story-pin[data-chapter="0"] .viewer-slot{top:18%!important;height:35%!important}
+ .story-pin[data-chapter="0"] .terra-console{max-height:46svh!important}
+}
+@media(orientation:landscape) and (max-height:540px) and (max-width:1200px){
+ .story-pin[data-chapter="0"] .viewer-slot{height:70%!important}
+ .terra-console{top:8svh!important;bottom:auto!important;max-height:84svh!important}
 }
 </style></body></html>
